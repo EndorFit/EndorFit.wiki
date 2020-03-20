@@ -18,5 +18,6 @@ Planned functionalities:
 1. Jakub Duś
 2. Jarosław Jatczak
 3. Jerzy Kukla
+4. Mateusz Malicki
 
 ![](file:///C:/Users/48720/Downloads/logo_transparent.png)
