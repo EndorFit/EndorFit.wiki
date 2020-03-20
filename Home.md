@@ -16,7 +16,7 @@ Planned functionalities:
 
 ## Team:
 1. Jakub Duś
-2. Jerzy Kukla
-3. Jarosław Jatczak
+2. Jarosław Jatczak
+3. Jerzy Kukla
 
 ![](file:///C:/Users/48720/Downloads/logo_transparent.png)
